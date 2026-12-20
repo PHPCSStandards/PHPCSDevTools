@@ -13,6 +13,7 @@
         {
             "skipUrlPatterns": [
                 "^https?://github\\.com/PHPCSStandards/PHPCSDevTools/compare/[0-9\\.]+?\\.{3}[0-9\\.]+",
+                "^https?://github\\.com/PHPCSStandards/PHPCSDevTools/commits/develop",
                 "https?://packagist\\.org/packages/phpcsstandards/phpcsdevtools#dev-develop"
             ],
             "deadOrAliveOptions": {
