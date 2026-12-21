@@ -93,13 +93,13 @@ jobs:
           fi
 
       - name: Check GitHub Pages status
-        uses: crazy-max/ghaction-github-status@f0ef9e1cf727f9f76f8485f8c525fa03afc4ec02 # v5.0.0
+        uses: crazy-max/ghaction-github-status@932ab9a351bb7d253906335c413511165765951a # v5.1.0
         with:
           pages_threshold: major_outage
 
       - name: Deploy the website
         if: success()
-        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
           build_dir: 'deploy'
           target_branch: 'gh-pages'
